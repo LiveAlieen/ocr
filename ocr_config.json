@@ -1,0 +1,19 @@
+{
+  "area1": [
+    882,
+    126,
+    1006,
+    185
+  ],
+  "area2": [
+    998,
+    566,
+    1158,
+    605
+  ],
+  "source_folder": "F:/Users/LiveA/Desktop/新建文件夹/2025.08.29_13.23.11_MuMuVMMHeadless.exe_3184",
+  "target_folder": "F:/Users/LiveA/Desktop/新建文件夹 (4)",
+  "delay": 1,
+  "hotkey": "ctrl+alt+o",
+  "ocr_method": "python"
+}
